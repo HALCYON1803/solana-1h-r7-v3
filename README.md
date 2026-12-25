@@ -1,8 +1,8 @@
 # R7 Core-Sleeve Momentum
 
-![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9.svg)
-![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/HALCYON1803/solana-1h-r7-v3/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/HALCYON1803/solana-1h-r7-v3/reward.svg)
+[![make.fun · u-bryanphan-solana-1h-bar-paper-e74995a9](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/HALCYON1803/solana-1h-r7-v3/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/HALCYON1803/solana-1h-r7-v3/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
 
 Paper-trading bot for the make.fun Solana 1H Bar Paper bounty
 (`bars-replay/v1`, entrypoint `main.ts`, 10,000 USDC paper capital,
